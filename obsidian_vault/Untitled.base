@@ -1,4 +1,3 @@
 views:
-  - type: cards
-    name: Table
-    order: []
+  - type: table
+    name: View

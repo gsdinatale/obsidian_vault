@@ -4,17 +4,20 @@
     "type": "split",
     "children": [
       {
-        "id": "96b561c75890ca88",
+        "id": "1816d0d592a37db6",
         "type": "tabs",
         "children": [
           {
-            "id": "dbb92385740e7319",
+            "id": "636c5a18bc35211d",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
-              "icon": "lucide-file",
-              "title": "New tab"
+              "type": "bases",
+              "state": {
+                "file": "Untitled 3.base",
+                "viewName": "View"
+              },
+              "icon": "lucide-table",
+              "title": "Untitled 3"
             }
           }
         ]
@@ -36,7 +39,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "path:\"Templates/\" ",
+                "query": "omarchy",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -54,7 +57,9 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": true
+                "autoReveal": true,
+                "showSearch": false,
+                "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
               "title": "Files"
@@ -100,8 +105,7 @@
               "title": "Calendar"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -189,16 +193,6 @@
               "icon": "git-pull-request",
               "title": "Source Control"
             }
-          },
-          {
-            "id": "c20b88a2b2249c08",
-            "type": "leaf",
-            "state": {
-              "type": "timer-view",
-              "state": {},
-              "icon": "lucide-ghost",
-              "title": "timer-view"
-            }
           }
         ],
         "currentTab": 4
@@ -239,51 +233,51 @@
       "syncthing-integration:Open Syncthing conflict manager modal": false
     }
   },
-  "active": "dbb92385740e7319",
+  "active": "636c5a18bc35211d",
   "lastOpenFiles": [
+    "Untitled 3.base",
+    "Untitled 1.base",
+    "Clippings/Bookmarks.md",
+    "Clippings/HackberryPi Cyberdeck Handheld with Q10 Keyboard by ZitaoTech on Tindie.md",
+    "Untitled 2.base",
+    "Clippings/2025 New Multifunctional Three-jet Flame Direct Injection Cigar Lighter with Built-in V-shaped Cigar Cutter Portable Five-in-one.md",
+    "Clippings/Getting started.md",
+    "Clippings/Sharing in a knowledge graph.md",
+    "Clippings/How to Be a Productive Powerhouse Using Time Blocking.md",
+    "Clippings/Three in the Morning.md",
+    "Clippings/Free Planners and Worksheets by Productive Flourishing.md",
+    "Clippings/HackberryPi_Zero with BB9900 keyboard.md",
+    "Clippings/ESP32 LoRaWAN Gateway Module  1-Channel, 868915MHz, 1.8 LCD.md",
+    "Clippings/ThinkNode M2 Meshtastic (LoRa) Signal Transceiver Powered By ESP32-S3 with 1.3” OLED Display.md",
+    "Clippings/Hands-ON With AT Commands The LoRaWAN Trainer.md",
+    "Clippings/Explore All Project Categories.md",
+    "Clippings/Ultra portable Keyboard Mouse Combo made of original Blackberry 9900 keyboard.md",
+    "Clippings/srg-kostyrkoobsidian-journal.md",
+    "Untitled 1.md",
+    "Clippings/Obsidian Bujo Templates.md",
+    "Clippings/Chasing-Your-Tail-NGREADME.md at main.md",
+    "Clippings/Welcome to our Hour of Code™! (video).md",
+    "Clippings/Releases · guardianprojectorbot-android.md",
+    "Clippings/The GUI Listen Address — Syncthing v1.29.7 documentation.md",
+    "Clippings/Out of Order Swiss GTM London for C$461 for sale from a Private Seller on Chrono24.md",
+    "Clippings/GR2®  Travel Rucksack  Made in USA.md",
+    "Clippings/Spring Money Clip.md",
+    "Clippings/Common Network Ports - CompTIA A+ 220-1101 - 2.1.md",
     "Untitled.base",
-    "Daily notes/2026-04-08.md",
-    "Daily notes/2026-06-18.md",
-    "READING/READING LISTS.md",
-    "PROJECT IDEAS!/Building A Compendium.md",
-    "Daily notes/2026-10-07.md",
-    "Junk Smiles/Junk Smiles.md",
+    "Untitled 4.base",
+    "Clippings",
     "Planning/Time blocking.canvas",
     "Junk Smiles",
-    "Daily notes/2026-01-15.md",
-    "Welcome.md",
-    "Templates/Yearly.md",
-    "Daily notes/2025-01-31.md",
     "Planning/A_quick_preview_of_our_free_planners_-_paid_subscribers_get_access_to_more!_(1_of_4)(1).png",
-    "Daily notes/2025-11-29.md",
     "PROJECT IDEAS!",
-    "Daily notes/2025-12-23.md",
-    "Daily notes/2025-11-26.md",
     "Planning/A_quick_preview_of_our_free_planners_-_paid_subscribers_get_access_to_more!_(4_of_4).png",
     "Planning/A_quick_preview_of_our_free_planners_-_paid_subscribers_get_access_to_more!_(2_of_4).png",
-    "Daily notes/2025-11-25.md",
-    "Daily notes/2025-05-14.md",
-    "Daily notes/2025-05-15.md",
-    "Daily notes/2025-06-06.md",
-    "Daily notes/2025-06-16.md",
-    "Daily notes/2025-10-20.md",
-    "Daily notes/2025-11-08.md",
-    "Daily notes/2025-11-24.md",
-    "Templates/2025-11-25.md",
     "Planning/A_quick_preview_of_our_free_planners_-_paid_subscribers_get_access_to_more!_(2_of_4) 1.png",
     "Planning/A_quick_preview_of_our_free_planners_-_paid_subscribers_get_access_to_more!_(3_of_4).png",
     "Planning/Pasted image 20251108174828.png",
     "Planning/Untitled.base",
-    "Planning/Time Blocking.md",
     "Planning",
-    "Templates/2025-05-15.md",
-    "Templates/2025-05-07.md",
-    "READING",
     "Templates/Untitled.canvas",
-    "Untitled.png",
-    "Untitled 1",
-    "Untitled/Drag and drop - Obsidian Help.url",
-    "Templates",
-    "Templates"
+    "Untitled.png"
   ]
 }

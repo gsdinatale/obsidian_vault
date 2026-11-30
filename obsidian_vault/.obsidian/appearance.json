@@ -1,5 +1,6 @@
 {
   "cssTheme": "Reverie",
   "baseFontSize": 18,
-  "accentColor": "#0a2299"
+  "accentColor": "#0a2299",
+  "showRibbon": true
 }
