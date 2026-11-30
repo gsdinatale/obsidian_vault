@@ -11,13 +11,10 @@
             "id": "636c5a18bc35211d",
             "type": "leaf",
             "state": {
-              "type": "bases",
-              "state": {
-                "file": "Untitled 3.base",
-                "viewName": "View"
-              },
-              "icon": "lucide-table",
-              "title": "Untitled 3"
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
             }
           }
         ]
@@ -233,7 +230,7 @@
       "syncthing-integration:Open Syncthing conflict manager modal": false
     }
   },
-  "active": "636c5a18bc35211d",
+  "active": "10bd1c5b5bc7d201",
   "lastOpenFiles": [
     "Untitled 3.base",
     "Untitled 1.base",
